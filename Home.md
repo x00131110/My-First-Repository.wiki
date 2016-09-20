@@ -1,8 +1,7 @@
 # Welcome to the My-First-Repository wiki!
 
 # **Our Objectives!**
-
-> bla clmkdk
+# On successful completion of this course we should be able to:
 
 
 
