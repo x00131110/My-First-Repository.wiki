@@ -27,6 +27,10 @@
 
 3. can be installed and run in its intended environments and achieves the general result its stakeholders desire.
 
+# Credit Where Credit's Due
+https://en.wikipedia.org/wiki/Software_testing
+http://elearning.it-tallaght.ie/pluginfile.php/304876/mod_resource/content/0/01-Lecture01a-SQAT-Introduction.pdf
+
 
 
 
